@@ -330,7 +330,7 @@ const App = () => {
                 4. Replace [GOOGLE_FORM_POST_URL] and entry IDs below.
             */}
             <form 
-              action="[GOOGLE_FORM_POST_URL]" 
+              action="https://docs.google.com/forms/d/e/1FAIpQLSffNUB9Aby-RVic5WYUjIlxeBjRqgd-6715r6ZSo2xWaGyF9w/formResponse" 
               method="POST"
               target="_blank"
               className="space-y-4 text-left max-w-2xl mx-auto"
@@ -339,7 +339,7 @@ const App = () => {
                 <div>
                   <label className="block text-sm font-bold text-slate-700 mb-1">Full Name</label>
                   <input 
-                    name="entry.[ID_FOR_NAME]"
+                    name="entry.1685029117"
                     type="text" 
                     required
                     className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-emerald-500 outline-none" 
@@ -349,7 +349,7 @@ const App = () => {
                 <div>
                   <label className="block text-sm font-bold text-slate-700 mb-1">Email Address</label>
                   <input 
-                    name="entry.[ID_FOR_EMAIL]"
+                    name="entry.1489086307"
                     type="email" 
                     required
                     className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-emerald-500 outline-none" 
@@ -360,7 +360,7 @@ const App = () => {
               <div>
                 <label className="block text-sm font-bold text-slate-700 mb-1">Your Comments</label>
                 <textarea 
-                  name="entry.[ID_FOR_COMMENTS]"
+                  name="entry.643286350"
                   rows="4" 
                   required
                   className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-emerald-500 outline-none" 
